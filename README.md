@@ -34,11 +34,11 @@ I design UI/UX in Figma alongside building.
 <!--START_SECTION:waka-->
 
 ```txt
-Kotlin            6 hrs 30 mins         ██████████▓░░░░░░░░░░░░░░   43.02 %
-TypeScript        3 hrs 38 mins         ██████░░░░░░░░░░░░░░░░░░░   24.12 %
-Markdown          1 hr 18 mins          ██▒░░░░░░░░░░░░░░░░░░░░░░   08.68 %
-JavaScript        1 hr 13 mins          ██░░░░░░░░░░░░░░░░░░░░░░░   08.14 %
-JSON              34 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.85 %
+Kotlin            6 hrs 3 mins          ██████████▒░░░░░░░░░░░░░░   41.67 %
+TypeScript        4 hrs 7 mins          ███████░░░░░░░░░░░░░░░░░░   28.35 %
+Markdown          1 hr 16 mins          ██▒░░░░░░░░░░░░░░░░░░░░░░   08.76 %
+JavaScript        1 hr 13 mins          ██░░░░░░░░░░░░░░░░░░░░░░░   08.48 %
+JSON              34 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.01 %
 ```
 
 <!--END_SECTION:waka-->
