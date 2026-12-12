@@ -34,11 +34,11 @@ I design UI/UX in Figma alongside building.
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown         3 hrs 42 mins         ████████▓░░░░░░░░░░░░░░░░   34.63 %
-CSS              2 hrs 57 mins         ███████░░░░░░░░░░░░░░░░░░   27.57 %
-TypeScript       1 hr 33 mins          ███▓░░░░░░░░░░░░░░░░░░░░░   14.51 %
-Text             52 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   08.15 %
-Python           31 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   04.92 %
+Markdown         4 hrs 30 mins         █████████▓░░░░░░░░░░░░░░░   38.87 %
+CSS              2 hrs 57 mins         ██████▒░░░░░░░░░░░░░░░░░░   25.47 %
+TypeScript       1 hr 33 mins          ███▒░░░░░░░░░░░░░░░░░░░░░   13.41 %
+Text             52 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   07.53 %
+Python           36 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.27 %
 ```
 
 <!--END_SECTION:waka-->
